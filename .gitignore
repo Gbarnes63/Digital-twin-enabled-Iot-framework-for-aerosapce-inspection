@@ -1,0 +1,70 @@
+# Python cache
+**/__pycache__/
+**/*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node modules (all locations)
+**/node_modules/
+
+# Frontend build output
+**/dist/
+**/build/
+**/.vite/
+
+# Databases and local state
+*.db
+*.sqlite
+*.sqlite3
+
+# Large data and media files
+*.csv
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.h264
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+*.wav
+*.mp3
+
+# Logs
+*.log
+logs/
+
+# Test/debug output
+*.json
+!package.json
+!package-lock.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Certificates and secrets
+*.pem
+*.key
+*.crt
+*.p12

@@ -1,0 +1,16 @@
+# Digital Twin Framework - Sensor Configuration
+
+sensors:
+  temperature:
+    - type: "ds18b20"
+      name: "Temperature Sensor 1"
+      device_path: "/sys/bus/w1/devices/28-0000"
+      enabled: true
+      sampling_rate: 1.0  # seconds
+      ema_enabled: true
+      ema_alpha: 0.3
+
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
